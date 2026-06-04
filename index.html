@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Sadek Amine — Full-Stack Developer, AI Enthusiast & Future Tech Founder. Building scalable web applications and intelligent systems." />
+  <meta name="keywords"
+    content="Sadek Amine, Full-Stack Developer, AI Engineer, React, Next.js, TypeScript, Portfolio" />
+  <meta name="author" content="Sadek Amine" />
+  <meta property="og:title" content="Sadek Amine | Full-Stack Developer & AI Enthusiast" />
+  <meta property="og:description"
+    content="Building scalable web applications and intelligent systems. Computer Science student with a passion for entrepreneurship." />
+  <meta property="og:type" content="website" />
+  <title>Sadek Amine | Full-Stack Developer & AI Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════ LOADING SCREEN ═══════════════════ -->
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader-container">
+      <div class="loader-logo">
+        <span class="loader-bracket">&lt;</span>
+        <img src="images/sadek-ia2.png" alt="">
+        <span class="loader-bracket">/&gt;</span>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <p class="loader-text" id="loader-text">Initializing...</p>
+    </div>
+    <canvas id="loader-particles"></canvas>
+  </div>
+
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav id="navbar" aria-label="Main Navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">Sadek</span>
+        <span class="logo-dot">.</span>
+        <span class="logo-accent">dev</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Journey</a></li>
+        <li><a href="#ai-innovation" class="nav-link" data-section="ai-innovation">AI &amp; Innovation</a></li>
+        <li><a href="#vision" class="nav-link" data-section="vision">Vision</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta" id="nav-cta-btn">Hire Me</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-text">Sadek</span>
+          <span class="logo-dot">.</span>
+          <span class="logo-accent">dev</span>
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+        <button class="drawer-close" id="drawer-close" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <ul class="drawer-links" role="list">
+        <li><a href="#hero" class="drawer-link" data-section="hero"><span class="drawer-icon"><i
+                class="fas fa-home"></i></span>Home</a></li>
+        <li><a href="#about" class="drawer-link" data-section="about"><span class="drawer-icon"><i
+                class="fas fa-user"></i></span>About</a></li>
+        <li><a href="#skills" class="drawer-link" data-section="skills"><span class="drawer-icon"><i
+                class="fas fa-code"></i></span>Skills</a></li>
+        <li><a href="#projects" class="drawer-link" data-section="projects"><span class="drawer-icon"><i
+                class="fas fa-project-diagram"></i></span>Projects</a></li>
+        <li><a href="#experience" class="drawer-link" data-section="experience"><span class="drawer-icon"><i
+                class="fas fa-road"></i></span>Journey</a></li>
+        <li><a href="#ai-innovation" class="drawer-link" data-section="ai-innovation"><span class="drawer-icon"><i
+                class="fas fa-brain"></i></span>AI &amp; Innovation</a></li>
+        <li><a href="#vision" class="drawer-link" data-section="vision"><span class="drawer-icon"><i
+                class="fas fa-rocket"></i></span>Vision</a></li>
+        <li><a href="#contact" class="drawer-link" data-section="contact"><span class="drawer-icon"><i
+                class="fas fa-envelope"></i></span>Contact</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="#contact" class="drawer-cta">Let's Work Together</a>
+        <div class="drawer-socials">
+          <a href="#" aria-label="GitHub" class="social-icon-sm"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn" class="social-icon-sm"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Twitter" class="social-icon-sm"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+    <section id="hero" aria-label="Hero">
+      <canvas id="particle-canvas"></canvas>
+
+      <!-- Ambient Orbs -->
+      <div class="orb orb-1" aria-hidden="true"></div>
+      <div class="orb orb-2" aria-hidden="true"></div>
+      <div class="orb orb-3" aria-hidden="true"></div>
+
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge reveal-up" data-delay="0">
+            <span class="badge-dot"></span>
+            Available for opportunities
+          </div>
+
+          <h1 class="hero-title reveal-up" data-delay="100">
+            <span class="title-greeting">Hey, I'm</span>
+            <span class="title-name">Sadek Amine</span>
+          </h1>
+
+          <div class="hero-typewriter reveal-up" data-delay="200">
+            <span class="typewriter-prefix">I build&nbsp;</span>
+            <span class="typewriter-text" id="typewriter-text"></span>
+            <span class="typewriter-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description reveal-up" data-delay="300">
+            Computer Science student & Full-Stack Developer crafting scalable web applications,
+            intelligent systems, and the digital products of tomorrow. Currently building at the intersection
+            of <span class="highlight">AI</span>, <span class="highlight">finance</span>, and <span
+              class="highlight">entrepreneurship</span>.
+          </p>
+
+          <div class="hero-actions reveal-up" data-delay="400">
+            <a href="#projects" class="btn btn-primary" id="hero-view-projects">
+              <span>View My Work</span>
+              <i class="fas fa-arrow-right btn-icon"></i>
+            </a>
+            <a href="#contact" class="btn btn-ghost" id="hero-contact-btn">
+              <span>Let's Connect</span>
+            </a>
+            <a href="#" class="btn btn-outline" id="hero-cv-btn" download>
+              <i class="fas fa-download btn-icon-left"></i>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero-stats reveal-up" data-delay="500">
+            <div class="stat-item">
+              <span class="stat-number" data-count="10">0</span>
+              <span class="stat-suffix">+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="8">0</span>
+              <span class="stat-suffix">+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-suffix">+</span>
+              <span class="stat-label">Years Coding</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-right" data-delay="200">
+          <div class="hero-avatar-wrap">
+            <div class="avatar-glow" aria-hidden="true"></div>
+            <div class="avatar-ring" aria-hidden="true"></div>
+            <div class="avatar-ring avatar-ring-2" aria-hidden="true"></div>
+            <div class="avatar-container">
+              <div class="avatar-placeholder" aria-label="Sadek Amine profile photo">
+                <img src="images/sadek-ia2.png" alt="Sadek Amine" class="avatar-img" />
+                <div class="avatar-code-overlay" aria-hidden="true">
+                  <span class="code-line"><span class="kw">const</span> dev = {</span>
+                  <span class="code-line">&nbsp;&nbsp;name: <span class="str">"Sadek"</span>,</span>
+                  <span class="code-line">&nbsp;&nbsp;role: <span class="str">"Full-Stack"</span>,</span>
+                  <span class="code-line">&nbsp;&nbsp;passion: <span class="str">"AI"</span>,</span>
+                  <span class="code-line">};</span>
+                </div>
+              </div>
+            </div>
+            <!-- Floating badges -->
+            <div class="float-badge float-badge-1" aria-hidden="true">
+              <i class="fab fa-react"></i> React
+            </div>
+            <div class="float-badge float-badge-2" aria-hidden="true">
+              <i class="fas fa-brain"></i> AI/ML
+            </div>
+            <div class="float-badge float-badge-3" aria-hidden="true">
+              <i class="fab fa-node-js"></i> Node.js
+            </div>
+            <div class="float-badge float-badge-4" aria-hidden="true">
+              <i class="fab fa-python"></i> Python
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-label="Scroll down">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span class="scroll-label">Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ ABOUT SECTION ═══════════════════ -->
+    <section id="about" class="section" aria-label="About Me">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">// 01. about</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">The story behind the developer</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal-left" data-delay="100">
+            <div class="about-card glass-card">
+              <div class="about-image-wrap">
+                <div class="about-image-placeholder" aria-label="Sadek Amine photo">
+                  <img src="images/sadek-ia2.png" alt="Sadek Amine" class="about-img" />
+                  <div class="about-image-glow" aria-hidden="true"></div>
+                </div>
+              </div>
+              <div class="about-quick-info">
+                <div class="quick-info-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Algeria 🇩🇿</span>
+                </div>
+                <div class="quick-info-item">
+                  <i class="fas fa-university"></i>
+                  <span>CS Student</span>
+                </div>
+                <div class="quick-info-item">
+                  <i class="fas fa-code"></i>
+                  <span>Full-Stack Dev</span>
+                </div>
+                <div class="quick-info-item">
+                  <i class="fas fa-brain"></i>
+                  <span>AI Enthusiast</span>
+                </div>
+              </div>
+              <div class="about-social-links">
+                <a href="#" class="social-pill" aria-label="GitHub" id="about-github"><i class="fab fa-github"></i>
+                  GitHub</a>
+                <a href="#" class="social-pill" aria-label="LinkedIn" id="about-linkedin"><i
+                    class="fab fa-linkedin"></i> LinkedIn</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal-right" data-delay="200">
+            <h3 class="about-heading">Building the future, one commit at a time.</h3>
+            <p class="about-text">
+              I'm <strong>Sadek Amine</strong>, a passionate Computer Science student and Full-Stack Developer
+              based in Algeria. My journey into software engineering started with a curiosity about how digital
+              products shape the world — and quickly evolved into a deep obsession with building things that matter.
+            </p>
+            <p class="about-text">
+              I specialize in building scalable, high-performance web applications using modern technologies
+              like <span class="tech-tag">React</span>, <span class="tech-tag">Next.js</span>,
+              <span class="tech-tag">TypeScript</span>, and <span class="tech-tag">Node.js</span>.
+              On the data side, I explore machine learning, data science, and AI systems using
+              <span class="tech-tag">Python</span>.
+            </p>
+            <p class="about-text">
+              Beyond code, I'm driven by entrepreneurship. I see technology not just as a craft but as a
+              vehicle for creating real value — whether that's disrupting financial systems, building intelligent
+              tools, or crafting experiences that make people's lives better.
+            </p>
+
+            <div class="about-values">
+              <div class="value-card glass-card">
+                <div class="value-icon"><i class="fas fa-rocket"></i></div>
+                <h4>Builder Mindset</h4>
+                <p>I ship products, not just code. Execution matters.</p>
+              </div>
+              <div class="value-card glass-card">
+                <div class="value-icon"><i class="fas fa-infinity"></i></div>
+                <h4>Continuous Growth</h4>
+                <p>Learning is the one habit I never skip.</p>
+              </div>
+              <div class="value-card glass-card">
+                <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                <h4>Problem-First</h4>
+                <p>Technology serves the human problem, not the other way around.</p>
+              </div>
+            </div>
+
+            <div class="about-cta">
+              <a href="#" class="btn btn-primary" id="about-cv-btn" download>
+                <i class="fas fa-download btn-icon-left"></i>
+                Download My CV
+              </a>
+              <a href="#projects" class="btn btn-ghost">View Projects</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ SKILLS SECTION ═══════════════════ -->
+    <section id="skills" class="section section-alt" aria-label="Skills">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">// 02. skills</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Arsenal</span></h2>
+          <p class="section-subtitle">Technologies I use to build extraordinary things</p>
+        </div>
+
+        <div class="skills-tabs reveal-up" data-delay="100">
+          <button class="skill-tab active" data-category="frontend" id="skill-tab-frontend">Frontend</button>
+          <button class="skill-tab" data-category="backend" id="skill-tab-backend">Backend</button>
+          <button class="skill-tab" data-category="ai" id="skill-tab-ai">AI & Data</button>
+          <button class="skill-tab" data-category="tools" id="skill-tab-tools">Tools & DevOps</button>
+        </div>
+
+        <div class="skills-content">
+          <!-- Frontend -->
+          <div class="skill-category active" id="skill-cat-frontend">
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-up" data-delay="0">
+                <div class="skill-icon"><i class="fab fa-react" style="color:#61dafb"></i></div>
+                <h4 class="skill-name">React</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="92" style="--skill-color:#61dafb"></div>
+                </div>
+                <span class="skill-level">92%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="50">
+                <div class="skill-icon"><i class="fas fa-n" style="color:#fff"></i></div>
+                <h4 class="skill-name">Next.js</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="88" style="--skill-color:#ffffff"></div>
+                </div>
+                <span class="skill-level">88%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="100">
+                <div class="skill-icon"><i class="fas fa-code" style="color:#3178c6"></i></div>
+                <h4 class="skill-name">TypeScript</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="85" style="--skill-color:#3178c6"></div>
+                </div>
+                <span class="skill-level">85%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="150">
+                <div class="skill-icon"><i class="fab fa-js-square" style="color:#f7df1e"></i></div>
+                <h4 class="skill-name">JavaScript</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="90" style="--skill-color:#f7df1e"></div>
+                </div>
+                <span class="skill-level">90%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="200">
+                <div class="skill-icon"><i class="fab fa-css3-alt" style="color:#1572b6"></i></div>
+                <h4 class="skill-name">CSS3 / SASS</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="88" style="--skill-color:#1572b6"></div>
+                </div>
+                <span class="skill-level">88%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="250">
+                <div class="skill-icon"><i class="fab fa-html5" style="color:#e34f26"></i></div>
+                <h4 class="skill-name">HTML5</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="95" style="--skill-color:#e34f26"></div>
+                </div>
+                <span class="skill-level">95%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-category" id="skill-cat-backend">
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-up" data-delay="0">
+                <div class="skill-icon"><i class="fab fa-node-js" style="color:#3c873a"></i></div>
+                <h4 class="skill-name">Node.js</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="85" style="--skill-color:#3c873a"></div>
+                </div>
+                <span class="skill-level">85%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="50">
+                <div class="skill-icon"><i class="fas fa-server" style="color:#4f8ef7"></i></div>
+                <h4 class="skill-name">Appwrite</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="82" style="--skill-color:#4f8ef7"></div>
+                </div>
+                <span class="skill-level">82%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="100">
+                <div class="skill-icon"><i class="fas fa-database" style="color:#00758f"></i></div>
+                <h4 class="skill-name">MySQL</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="80" style="--skill-color:#00758f"></div>
+                </div>
+                <span class="skill-level">80%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="150">
+                <div class="skill-icon"><i class="fas fa-leaf" style="color:#4db33d"></i></div>
+                <h4 class="skill-name">MongoDB</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="75" style="--skill-color:#4db33d"></div>
+                </div>
+                <span class="skill-level">75%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="200">
+                <div class="skill-icon"><i class="fas fa-bolt" style="color:#7c3aed"></i></div>
+                <h4 class="skill-name">REST APIs</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="90" style="--skill-color:#7c3aed"></div>
+                </div>
+                <span class="skill-level">90%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="250">
+                <div class="skill-icon"><i class="fas fa-lock" style="color:#06b6d4"></i></div>
+                <h4 class="skill-name">Banking Systems</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="78" style="--skill-color:#06b6d4"></div>
+                </div>
+                <span class="skill-level">78%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI & Data -->
+          <div class="skill-category" id="skill-cat-ai">
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-up" data-delay="0">
+                <div class="skill-icon"><i class="fab fa-python" style="color:#ffd43b"></i></div>
+                <h4 class="skill-name">Python</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="88" style="--skill-color:#ffd43b"></div>
+                </div>
+                <span class="skill-level">88%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="50">
+                <div class="skill-icon"><i class="fas fa-brain" style="color:#ff6b6b"></i></div>
+                <h4 class="skill-name">Machine Learning</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="75" style="--skill-color:#ff6b6b"></div>
+                </div>
+                <span class="skill-level">75%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="100">
+                <div class="skill-icon"><i class="fas fa-chart-line" style="color:#4f8ef7"></i></div>
+                <h4 class="skill-name">Data Science</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="78" style="--skill-color:#4f8ef7"></div>
+                </div>
+                <span class="skill-level">78%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="150">
+                <div class="skill-icon"><i class="fas fa-robot" style="color:#7c3aed"></i></div>
+                <h4 class="skill-name">AI Integration</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="80" style="--skill-color:#7c3aed"></div>
+                </div>
+                <span class="skill-level">80%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="200">
+                <div class="skill-icon"><i class="fas fa-table" style="color:#06b6d4"></i></div>
+                <h4 class="skill-name">Pandas / NumPy</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="82" style="--skill-color:#06b6d4"></div>
+                </div>
+                <span class="skill-level">82%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="250">
+                <div class="skill-icon"><i class="fas fa-project-diagram" style="color:#ff9500"></i></div>
+                <h4 class="skill-name">Neural Networks</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="68" style="--skill-color:#ff9500"></div>
+                </div>
+                <span class="skill-level">68%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-category" id="skill-cat-tools">
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-up" data-delay="0">
+                <div class="skill-icon"><i class="fab fa-git-alt" style="color:#f05032"></i></div>
+                <h4 class="skill-name">Git / GitHub</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="90" style="--skill-color:#f05032"></div>
+                </div>
+                <span class="skill-level">90%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="50">
+                <div class="skill-icon"><i class="fab fa-docker" style="color:#0db7ed"></i></div>
+                <h4 class="skill-name">Docker</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="70" style="--skill-color:#0db7ed"></div>
+                </div>
+                <span class="skill-level">70%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="100">
+                <div class="skill-icon"><i class="fab fa-figma" style="color:#f24e1e"></i></div>
+                <h4 class="skill-name">Figma</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="75" style="--skill-color:#f24e1e"></div>
+                </div>
+                <span class="skill-level">75%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="150">
+                <div class="skill-icon"><i class="fab fa-linux" style="color:#fcc624"></i></div>
+                <h4 class="skill-name">Linux / CLI</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="80" style="--skill-color:#fcc624"></div>
+                </div>
+                <span class="skill-level">80%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="200">
+                <div class="skill-icon"><i class="fas fa-cloud" style="color:#4f8ef7"></i></div>
+                <h4 class="skill-name">Cloud / Vercel</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="78" style="--skill-color:#4f8ef7"></div>
+                </div>
+                <span class="skill-level">78%</span>
+              </div>
+              <div class="skill-card glass-card reveal-up" data-delay="250">
+                <div class="skill-icon"><i class="fas fa-terminal" style="color:#7c3aed"></i></div>
+                <h4 class="skill-name">VSCode / DevTools</h4>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="92" style="--skill-color:#7c3aed"></div>
+                </div>
+                <span class="skill-level">92%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ PROJECTS SECTION ═══════════════════ -->
+    <section id="projects" class="section" aria-label="Featured Projects">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">// 03. projects</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Products built with purpose, performance, and precision</p>
+        </div>
+
+        <div class="project-filters reveal-up" data-delay="100">
+          <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+          <button class="filter-btn" data-filter="web" id="filter-web">Web Apps</button>
+          <button class="filter-btn" data-filter="fintech" id="filter-fintech">FinTech</button>
+          <button class="filter-btn" data-filter="ai" id="filter-ai">AI / Data</button>
+          <button class="filter-btn" data-filter="marketplace" id="filter-marketplace">Marketplace</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- UniPay -->
+          <article class="project-card glass-card reveal-up" data-category="web fintech" data-delay="0"
+            id="project-unipay">
+            <div class="project-image" style="--proj-color:#4f8ef7">
+              <div class="project-bg-pattern"></div>
+              <div class="project-icon-large"><i class="fas fa-university"></i></div>
+              <div class="project-badges">
+                <span class="proj-badge">FinTech</span>
+                <span class="proj-badge">Featured</span>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions-overlay">
+                  <a href="#" class="proj-action-btn" aria-label="View live demo" id="unipay-demo"><i
+                      class="fas fa-external-link-alt"></i></a>
+                  <a href="#" class="proj-action-btn" aria-label="View GitHub" id="unipay-github"><i
+                      class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">UniPay</h3>
+              <p class="project-subtitle">Digital Banking Platform</p>
+              <p class="project-desc">
+                A comprehensive digital banking platform with real-time transaction processing,
+                multi-account management, secure authentication, and advanced analytics dashboards.
+                Built to handle high-volume financial operations at scale.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag-sm">Next.js</span>
+                <span class="tech-tag-sm">TypeScript</span>
+                <span class="tech-tag-sm">Appwrite</span>
+                <span class="tech-tag-sm">MySQL</span>
+                <span class="tech-tag-sm">Plaid API</span>
+              </div>
+              <div class="project-footer">
+                <div class="project-metrics">
+                  <span class="metric"><i class="fas fa-star"></i> Banking-grade security</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="proj-link" id="unipay-link-demo">Demo <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FrostBudget -->
+          <article class="project-card glass-card reveal-up" data-category="web fintech" data-delay="100"
+            id="project-frostbudget">
+            <div class="project-image" style="--proj-color:#06b6d4">
+              <div class="project-bg-pattern"></div>
+              <div class="project-icon-large"><i class="fas fa-wallet"></i></div>
+              <div class="project-badges">
+                <span class="proj-badge">FinTech</span>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions-overlay">
+                  <a href="#" class="proj-action-btn" aria-label="View live demo" id="frost-demo"><i
+                      class="fas fa-external-link-alt"></i></a>
+                  <a href="#" class="proj-action-btn" aria-label="View GitHub" id="frost-github"><i
+                      class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">FrostBudget</h3>
+              <p class="project-subtitle">Budget Management Platform</p>
+              <p class="project-desc">
+                An intelligent personal finance platform that tracks spending, manages budgets,
+                and provides AI-powered insights to help users achieve their financial goals
+                through smart categorization and predictive analytics.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag-sm">React</span>
+                <span class="tech-tag-sm">Node.js</span>
+                <span class="tech-tag-sm">MySQL</span>
+                <span class="tech-tag-sm">Chart.js</span>
+              </div>
+              <div class="project-footer">
+                <div class="project-metrics">
+                  <span class="metric"><i class="fas fa-chart-pie"></i> Smart analytics engine</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="proj-link" id="frost-link-demo">Demo <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stock Portfolio Optimizer -->
+          <article class="project-card glass-card reveal-up" data-category="web ai" data-delay="200" id="project-stock">
+            <div class="project-image" style="--proj-color:#7c3aed">
+              <div class="project-bg-pattern"></div>
+              <div class="project-icon-large"><i class="fas fa-chart-line"></i></div>
+              <div class="project-badges">
+                <span class="proj-badge">AI</span>
+                <span class="proj-badge">Finance</span>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions-overlay">
+                  <a href="#" class="proj-action-btn" aria-label="View live demo" id="stock-demo"><i
+                      class="fas fa-external-link-alt"></i></a>
+                  <a href="#" class="proj-action-btn" aria-label="View GitHub" id="stock-github"><i
+                      class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Stock Portfolio Optimizer</h3>
+              <p class="project-subtitle">AI-Powered Investment Analysis</p>
+              <p class="project-desc">
+                An ML-driven stock portfolio optimization tool that uses Modern Portfolio Theory
+                and predictive models to maximize returns while minimizing risk. Features
+                real-time data feeds, backtesting, and portfolio rebalancing recommendations.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag-sm">Python</span>
+                <span class="tech-tag-sm">Pandas</span>
+                <span class="tech-tag-sm">Scikit-learn</span>
+                <span class="tech-tag-sm">React</span>
+                <span class="tech-tag-sm">FastAPI</span>
+              </div>
+              <div class="project-footer">
+                <div class="project-metrics">
+                  <span class="metric"><i class="fas fa-robot"></i> ML-powered predictions</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="proj-link" id="stock-link-demo">Demo <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mahalat Marketplace -->
+          <article class="project-card glass-card reveal-up" data-category="web marketplace" data-delay="300"
+            id="project-mahalat">
+            <div class="project-image" style="--proj-color:#f59e0b">
+              <div class="project-bg-pattern"></div>
+              <div class="project-icon-large"><i class="fas fa-store"></i></div>
+              <div class="project-badges">
+                <span class="proj-badge">Marketplace</span>
+              </div>
+              <div class="project-overlay">
+                <div class="project-actions-overlay">
+                  <a href="#" class="proj-action-btn" aria-label="View live demo" id="mahalat-demo"><i
+                      class="fas fa-external-link-alt"></i></a>
+                  <a href="#" class="proj-action-btn" aria-label="View GitHub" id="mahalat-github"><i
+                      class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Mahalat</h3>
+              <p class="project-subtitle">E-Commerce Marketplace Platform</p>
+              <p class="project-desc">
+                A full-featured marketplace connecting buyers and sellers with real-time inventory
+                management, secure payment integration, seller dashboards, and advanced search.
+                Built for scale with a focus on North African markets.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag-sm">Next.js</span>
+                <span class="tech-tag-sm">TypeScript</span>
+                <span class="tech-tag-sm">Appwrite</span>
+                <span class="tech-tag-sm">Stripe</span>
+                <span class="tech-tag-sm">Algolia</span>
+              </div>
+              <div class="project-footer">
+                <div class="project-metrics">
+                  <span class="metric"><i class="fas fa-shopping-cart"></i> Full-stack e-commerce</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="proj-link" id="mahalat-link-demo">Demo <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ EXPERIENCE & LEARNING ═══════════════════ -->
+    <section id="experience" class="section section-alt" aria-label="Experience and Learning Journey">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">// 04. journey</span>
+          <h2 class="section-title">Experience &amp; <span class="gradient-text">Learning Journey</span></h2>
+          <p class="section-subtitle">Every step has been a deliberate move toward mastery</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <div class="timeline-item reveal-left" data-delay="0">
+            <div class="timeline-dot" aria-hidden="true">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <span class="timeline-date">2023 — Present</span>
+                <span class="timeline-tag">Education</span>
+              </div>
+              <h3 class="timeline-title">Computer Science Degree</h3>
+              <p class="timeline-company"><i class="fas fa-university"></i> University — Algeria</p>
+              <p class="timeline-desc">
+                Pursuing a Computer Science degree with focus on algorithms, data structures,
+                systems programming, and software engineering principles. Maintaining strong
+                academic performance while building real-world projects.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill">Algorithms</span>
+                <span class="timeline-skill">Data Structures</span>
+                <span class="timeline-skill">Systems Design</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right" data-delay="100">
+            <div class="timeline-dot" aria-hidden="true">
+              <i class="fas fa-university"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <span class="timeline-date">2024 — Present</span>
+                <span class="timeline-tag">Development</span>
+              </div>
+              <h3 class="timeline-title">Banking Systems Developer</h3>
+              <p class="timeline-company"><i class="fas fa-building"></i> FinTech Projects</p>
+              <p class="timeline-desc">
+                Developed and maintained banking-grade web applications with a focus on
+                security, compliance, and performance. Built transaction processing systems,
+                account management modules, and real-time financial dashboards.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill">Security</span>
+                <span class="timeline-skill">Transactions</span>
+                <span class="timeline-skill">APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left" data-delay="200">
+            <div class="timeline-dot" aria-hidden="true">
+              <i class="fab fa-react"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <span class="timeline-date">2024</span>
+                <span class="timeline-tag">Certification</span>
+              </div>
+              <h3 class="timeline-title">Advanced React & Next.js Mastery</h3>
+              <p class="timeline-company"><i class="fas fa-certificate"></i> Self-Directed Learning</p>
+              <p class="timeline-desc">
+                Completed an intensive deep-dive into the React ecosystem, including advanced
+                patterns, performance optimization, server-side rendering, and the Next.js App
+                Router architecture. Built multiple production-grade applications.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill">React Patterns</span>
+                <span class="timeline-skill">Next.js 14</span>
+                <span class="timeline-skill">Performance</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right" data-delay="300">
+            <div class="timeline-dot" aria-hidden="true">
+              <i class="fas fa-brain"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <span class="timeline-date">2024 — Present</span>
+                <span class="timeline-tag">AI / ML</span>
+              </div>
+              <h3 class="timeline-title">AI & Data Science Journey</h3>
+              <p class="timeline-company"><i class="fas fa-robot"></i> Research & Projects</p>
+              <p class="timeline-desc">
+                Diving deep into machine learning, data science, and AI engineering. Built the
+                Stock Portfolio Optimizer using ML models, explored neural networks, and started
+                integrating AI capabilities into full-stack applications.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill">Python</span>
+                <span class="timeline-skill">Scikit-learn</span>
+                <span class="timeline-skill">NLP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left" data-delay="400">
+            <div class="timeline-dot" aria-hidden="true">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <span class="timeline-date">2025 — Present</span>
+                <span class="timeline-tag">Entrepreneurship</span>
+              </div>
+              <h3 class="timeline-title">Building Mahalat Marketplace</h3>
+              <p class="timeline-company"><i class="fas fa-store"></i> Founder / Full-Stack Lead</p>
+              <p class="timeline-desc">
+                Leading the design, development, and launch strategy of Mahalat — a marketplace
+                platform targeting North African markets. Managing end-to-end from product
+                ideation to technical architecture and execution.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill">Entrepreneurship</span>
+                <span class="timeline-skill">Product</span>
+                <span class="timeline-skill">Leadership</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ AI & INNOVATION ═══════════════════ -->
+    <section id="ai-innovation" class="section" aria-label="AI and Innovation">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">// 05. ai & innovation</span>
+          <h2 class="section-title">AI &amp; <span class="gradient-text">Innovation</span></h2>
+          <p class="section-subtitle">Exploring the frontiers of intelligent systems</p>
+        </div>
+
+        <div class="ai-showcase">
+          <div class="ai-intro reveal-up" data-delay="100">
+            <div class="ai-terminal glass-card">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span class="t-dot dot-red"></span>
+                  <span class="t-dot dot-yellow"></span>
+                  <span class="t-dot dot-green"></span>
+                </div>
+                <span class="terminal-title">sadek@ai-lab ~ %</span>
+              </div>
+              <div class="terminal-body" id="terminal-body">
+                <div class="terminal-line">
+                  <span class="t-prompt">$</span>
+                  <span class="t-cmd"> python analyze.py --mode=deep-learning</span>
+                </div>
+                <div class="terminal-line t-output">
+                  <span class="t-success">✓</span> Loading neural network architecture...
+                </div>
+                <div class="terminal-line t-output">
+                  <span class="t-success">✓</span> Training model on financial dataset...
+                </div>
+                <div class="terminal-line t-output">
+                  <span class="t-success">✓</span> Accuracy: <span class="t-highlight">94.7%</span>
+                </div>
+                <div class="terminal-line t-output">
+                  <span class="t-success">✓</span> Generating portfolio recommendations...
+                </div>
+                <div class="terminal-line">
+                  <span class="t-prompt">$</span>
+                  <span class="t-cmd t-blink"> _</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ai-cards reveal-right" data-delay="200">
+            <div class="ai-card glass-card">
+              <div class="ai-card-icon" style="--ai-color: #4f8ef7">
+                <i class="fas fa-network-wired"></i>
+              </div>
+              <h3>Machine Learning</h3>
+              <p>Applying supervised & unsupervised learning algorithms to solve real prediction and classification
+                problems.</p>
+              <ul class="ai-list">
+                <li>Regression models for financial forecasting</li>
+                <li>Classification for risk assessment</li>
+                <li>Clustering for market segmentation</li>
+              </ul>
+            </div>
+            <div class="ai-card glass-card">
+              <div class="ai-card-icon" style="--ai-color: #7c3aed">
+                <i class="fas fa-brain"></i>
+              </div>
+              <h3>Natural Language Processing</h3>
+              <p>Building text understanding systems — from sentiment analysis to document processing and AI chatbots.
+              </p>
+              <ul class="ai-list">
+                <li>Sentiment analysis pipelines</li>
+                <li>Text classification systems</li>
+                <li>LLM API integration</li>
+              </ul>
+            </div>
+            <div class="ai-card glass-card">
+              <div class="ai-card-icon" style="--ai-color: #06b6d4">
+                <i class="fas fa-chart-bar"></i>
+              </div>
+              <h3>Data Engineering</h3>
+              <p>Designing data pipelines, dashboards, and analytics systems that transform raw data into actionable
+                insights.</p>
+              <ul class="ai-list">
+                <li>ETL pipeline design</li>
+                <li>Interactive data visualization</li>
+                <li>Statistical analysis & reporting</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="ai-stats reveal-up" data-delay="300">
+          <div class="ai-stat-card glass-card">
+            <div class="ai-stat-icon"><i class="fas fa-database"></i></div>
+            <div class="ai-stat-number">50K+</div>
+            <div class="ai-stat-label">Data Points Processed</div>
+          </div>
+          <div class="ai-stat-card glass-card">
+            <div class="ai-stat-icon"><i class="fas fa-cogs"></i></div>
+            <div class="ai-stat-number">12+</div>
+            <div class="ai-stat-label">ML Models Built</div>
+          </div>
+          <div class="ai-stat-card glass-card">
+            <div class="ai-stat-icon"><i class="fas fa-percentage"></i></div>
+            <div class="ai-stat-number">94%</div>
+            <div class="ai-stat-label">Model Accuracy</div>
+          </div>
+          <div class="ai-stat-card glass-card">
+            <div class="ai-stat-icon"><i class="fas fa-robot"></i></div>
+            <div class="ai-stat-number">5+</div>
+            <div class="ai-stat-label">AI Projects Shipped</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ FUTURE VISION ═══════════════════ -->
+    <section id="vision" class="section section-alt" aria-label="Future Vision">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">// 06. vision</span>
+          <h2 class="section-title">Future <span class="gradient-text">Vision</span></h2>
+          <p class="section-subtitle">Where I'm heading — and what I'm building toward</p>
+        </div>
+
+        <div class="vision-hero reveal-up" data-delay="100">
+          <div class="vision-quote glass-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <blockquote>
+              "I don't just want to write code — I want to build companies, solve problems that
+              matter at scale, and leave a mark on how the next generation of developers and
+              entrepreneurs in Africa and beyond think about technology."
+            </blockquote>
+            <footer class="quote-author">— Sadek Amine</footer>
+          </div>
+        </div>
+
+        <div class="vision-grid">
+          <div class="vision-card glass-card reveal-up" data-delay="0">
+            <div class="vision-icon" style="--v-color: #4f8ef7">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <div class="vision-number">01</div>
+            <h3>Tech Founder</h3>
+            <p>
+              Launch a tech startup that solves a critical problem in African markets using
+              AI and modern software. Aim to build the next generation of financial infrastructure
+              for the continent.
+            </p>
+            <div class="vision-timeline">Target: 2026–2027</div>
+          </div>
+
+          <div class="vision-card glass-card reveal-up" data-delay="100">
+            <div class="vision-icon" style="--v-color: #7c3aed">
+              <i class="fas fa-brain"></i>
+            </div>
+            <div class="vision-number">02</div>
+            <h3>AI Engineer</h3>
+            <p>
+              Become a world-class AI engineer, specializing in building intelligent systems
+              that integrate seamlessly into real-world products — from financial tools to
+              smart marketplaces and beyond.
+            </p>
+            <div class="vision-timeline">Target: 2025–2026</div>
+          </div>
+
+          <div class="vision-card glass-card reveal-up" data-delay="200">
+            <div class="vision-icon" style="--v-color: #06b6d4">
+              <i class="fas fa-globe-africa"></i>
+            </div>
+            <div class="vision-number">03</div>
+            <h3>African Tech Ecosystem</h3>
+            <p>
+              Contribute to the growth of the African developer community through open source,
+              mentorship, and building infrastructure that helps startups in MENA and
+              Sub-Saharan Africa scale.
+            </p>
+            <div class="vision-timeline">Ongoing</div>
+          </div>
+
+          <div class="vision-card glass-card reveal-up" data-delay="300">
+            <div class="vision-icon" style="--v-color: #f59e0b">
+              <i class="fas fa-microchip"></i>
+            </div>
+            <div class="vision-number">04</div>
+            <h3>Deep Tech Research</h3>
+            <p>
+              Pursue graduate research in AI and distributed systems, contributing to
+              open problems in ML interpretability, efficient inference, and
+              AI safety as the field matures.
+            </p>
+            <div class="vision-timeline">Target: 2027+</div>
+          </div>
+        </div>
+
+        <div class="vision-roadmap reveal-up" data-delay="400">
+          <h3 class="roadmap-title">2025–2028 Roadmap</h3>
+          <div class="roadmap-track">
+            <div class="roadmap-item active">
+              <div class="roadmap-dot"></div>
+              <div class="roadmap-content">
+                <span class="roadmap-year">2025</span>
+                <span class="roadmap-goal">Ship Mahalat · Master AI/ML</span>
+              </div>
+            </div>
+            <div class="roadmap-connector"></div>
+            <div class="roadmap-item">
+              <div class="roadmap-dot"></div>
+              <div class="roadmap-content">
+                <span class="roadmap-year">2026</span>
+                <span class="roadmap-goal">Launch Startup · Join Elite Dev Team</span>
+              </div>
+            </div>
+            <div class="roadmap-connector"></div>
+            <div class="roadmap-item">
+              <div class="roadmap-dot"></div>
+              <div class="roadmap-content">
+                <span class="roadmap-year">2027</span>
+                <span class="roadmap-goal">Scale Product · Graduate Research</span>
+              </div>
+            </div>
+            <div class="roadmap-connector"></div>
+            <div class="roadmap-item">
+              <div class="roadmap-dot"></div>
+              <div class="roadmap-content">
+                <span class="roadmap-year">2028</span>
+                <span class="roadmap-goal">Series A · International Expansion</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT SECTION ═══════════════════ -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">// 07. contact</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">Open to opportunities, collaborations, and good conversations</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal-left" data-delay="100">
+            <div class="contact-intro glass-card">
+              <div class="contact-status">
+                <span class="status-dot pulse"></span>
+                <span>Available for freelance & full-time opportunities</span>
+              </div>
+              <h3>Let's build something <span class="gradient-text">extraordinary</span> together.</h3>
+              <p>
+                Whether you have a project in mind, want to discuss AI and technology, or
+                just want to connect with a fellow builder — my inbox is always open.
+              </p>
+
+              <div class="contact-channels">
+                <a href="mailto:sadekamine@example.com" class="contact-channel" id="contact-email">
+                  <div class="channel-icon"><i class="fas fa-envelope"></i></div>
+                  <div class="channel-info">
+                    <span class="channel-label">Email</span>
+                    <span class="channel-value">sadekamine@example.com</span>
+                  </div>
+                  <i class="fas fa-arrow-right channel-arrow"></i>
+                </a>
+                <a href="#" class="contact-channel" id="contact-linkedin">
+                  <div class="channel-icon" style="color:#0077b5"><i class="fab fa-linkedin"></i></div>
+                  <div class="channel-info">
+                    <span class="channel-label">LinkedIn</span>
+                    <span class="channel-value">Connect with me</span>
+                  </div>
+                  <i class="fas fa-arrow-right channel-arrow"></i>
+                </a>
+                <a href="#" class="contact-channel" id="contact-github">
+                  <div class="channel-icon"><i class="fab fa-github"></i></div>
+                  <div class="channel-info">
+                    <span class="channel-label">GitHub</span>
+                    <span class="channel-value">View my repositories</span>
+                  </div>
+                  <i class="fas fa-arrow-right channel-arrow"></i>
+                </a>
+                <a href="#" class="contact-channel" id="contact-twitter">
+                  <div class="channel-icon" style="color:#1da1f2"><i class="fab fa-twitter"></i></div>
+                  <div class="channel-info">
+                    <span class="channel-label">Twitter / X</span>
+                    <span class="channel-value">Follow my journey</span>
+                  </div>
+                  <i class="fas fa-arrow-right channel-arrow"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal-right" data-delay="200">
+            <form class="contact-form glass-card" id="contact-form" novalidate>
+              <h3 class="form-title">Send a Message</h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Your Name</label>
+                  <div class="input-wrap">
+                    <i class="fas fa-user input-icon"></i>
+                    <input type="text" id="contact-name" name="name" class="form-input" placeholder="John Doe" required
+                      autocomplete="name" />
+                  </div>
+                  <span class="form-error" id="error-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email-input" class="form-label">Email Address</label>
+                  <div class="input-wrap">
+                    <i class="fas fa-envelope input-icon"></i>
+                    <input type="email" id="contact-email-input" name="email" class="form-input"
+                      placeholder="john@example.com" required autocomplete="email" />
+                  </div>
+                  <span class="form-error" id="error-email"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <div class="input-wrap">
+                  <i class="fas fa-tag input-icon"></i>
+                  <input type="text" id="contact-subject" name="subject" class="form-input"
+                    placeholder="Project collaboration, Job opportunity..." required />
+                </div>
+                <span class="form-error" id="error-subject"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <div class="input-wrap textarea-wrap">
+                  <i class="fas fa-comment input-icon textarea-icon"></i>
+                  <textarea id="contact-message" name="message" class="form-input form-textarea"
+                    placeholder="Tell me about your project or idea..." required rows="5"></textarea>
+                </div>
+                <span class="form-error" id="error-message"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+                <span class="btn-text">Send Message</span>
+                <i class="fas fa-paper-plane btn-icon"></i>
+              </button>
+
+              <div class="form-success" id="form-success" aria-live="polite">
+                <i class="fas fa-check-circle"></i>
+                <span>Message sent! I'll reply within 24 hours.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer id="footer" aria-label="Footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo footer-logo">
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-text">Sadek</span>
+            <span class="logo-dot">.</span>
+            <span class="logo-accent">dev</span>
+            <span class="logo-bracket">/&gt;</span>
+          </a>
+          <p class="footer-tagline">Building the future,<br>one commit at a time.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="GitHub" id="footer-github"><i class="fab fa-github"></i></a>
+            <a href="#" class="footer-social" aria-label="LinkedIn" id="footer-linkedin"><i
+                class="fab fa-linkedin"></i></a>
+            <a href="#" class="footer-social" aria-label="Twitter" id="footer-twitter"><i
+                class="fab fa-twitter"></i></a>
+            <a href="mailto:sadekamine@example.com" class="footer-social" aria-label="Email" id="footer-email"><i
+                class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-group-title">Navigation</h4>
+          <ul role="list">
+            <li><a href="#hero" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#skills" class="footer-link">Skills</a></li>
+            <li><a href="#projects" class="footer-link">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-group-title">More</h4>
+          <ul role="list">
+            <li><a href="#experience" class="footer-link">Journey</a></li>
+            <li><a href="#ai-innovation" class="footer-link">AI & Innovation</a></li>
+            <li><a href="#vision" class="footer-link">Vision</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-group-title">Projects</h4>
+          <ul role="list">
+            <li><a href="#" class="footer-link">UniPay</a></li>
+            <li><a href="#" class="footer-link">FrostBudget</a></li>
+            <li><a href="#" class="footer-link">Stock Optimizer</a></li>
+            <li><a href="#" class="footer-link">Mahalat</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; <span id="footer-year"></span> Sadek Amine. Crafted with
+          <span class="heart">♥</span> and a lot of <span class="coffee">☕</span>
+        </p>
+        <p class="footer-built">
+          Built with <span class="tech-tag-sm">HTML</span>
+          <span class="tech-tag-sm">CSS</span>
+          <span class="tech-tag-sm">JavaScript</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursor-follower" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
